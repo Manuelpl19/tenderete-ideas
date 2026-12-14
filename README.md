@@ -1,14 +1,31 @@
 # Tenderete de ideas
 
 Aplicación web para apuntar ideas colgándolas de cordones, como la ropa tendida al sol.
-Fondo negro, tarjetas de colores sujetas con pinzas y balanceo suave.
+Fondo negro, tarjetas de colores sujetas con pinzas de madera y balanceo suave.
 
+## Stack
+- **React 19** + **Vite** (frontend, sin servidor)
+- **Tailwind CSS 4** para los estilos
+- Datos guardados localmente en el navegador (`localStorage`)
+
+## Funciones
 - Añadir, editar, destacar, archivar y borrar ideas.
-- Categorías y colores por idea.
-- Buscador y filtros.
+- Categorías con contador, colores por idea, buscador y ordenación.
 - Exportar e importar copia de seguridad en JSON.
-- Datos guardados localmente en el navegador (`localStorage`).
 - Atajos: `⌘K` nueva idea, `/` buscar.
+
+## Desarrollo
+```bash
+npm install
+npm run dev
+```
+
+## Publicación (GitHub Pages)
+GitHub Pages sirve la raíz del repositorio, así que el build se deja en la raíz:
+```bash
+./scripts/build-pages.sh
+```
+El código fuente vive en `src/`; `index.html` y `assets/` de la raíz son el resultado compilado.
 
 ## Instalación en Mac
 Abre la página publicada en Safari → Archivo → Añadir al Dock.
