@@ -1,5 +1,8 @@
 # Tenderete de ideas
 
+
+> Aplicación personal, simple y eficaz a propósito: sin servidor ni cuentas, los datos se guardan en local en mi ordenador y la uso para apuntar ideas.
+
 Aplicación web para apuntar ideas colgándolas de cordones, como la ropa tendida al sol.
 Fondo negro, tarjetas de colores sujetas con pinzas de madera y balanceo suave.
 
