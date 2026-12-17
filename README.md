@@ -1,5 +1,6 @@
 # Tenderete de ideas
 
+🔗 **App publicada:** [https://manuelpl19.github.io/tenderete-ideas/](https://manuelpl19.github.io/tenderete-ideas/)
 
 > Aplicación personal, simple y eficaz a propósito: sin servidor ni cuentas, los datos se guardan en local en mi ordenador y la uso para apuntar ideas.
 
